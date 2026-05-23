@@ -1,0 +1,19 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 14-Dec-2023, 5:00:04 PM
+    Author     : shubham khedekar
+*/
+
+.p-bg{
+    /*chose color from material UI Color*/
+    background-color: #2196f3 !important;
+}
+
+.context{
+/*    due to this we zig-zag design from for particular div*/
+/*    search for clippy clippath*/
+    clip-path: polygon(0 0, 100% 0, 100% 30%, 100% 100%, 77% 91%, 29% 100%, 0 92%, 0 27%);
+}
